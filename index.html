@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>blonde — um tributo a frank ocean</title>
+  <meta name="description" content="Uma página tributo à estética do álbum Blonde, de Frank Ocean." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- faixa vertical assinatura, ecoa o lettering minimalista da era Blonde -->
+  <div class="spine" aria-hidden="true">
+    <span>BLOND</span><span>BLOND</span><span>BLOND</span>
+  </div>
+
+  <header class="hero">
+    <img
+      class="hero__image"
+      src="https://res.cloudinary.com/l240ocdn/image/upload/w_1600,h_2000,c_fill,g_auto,q_auto/v1785268842/blonde_cover_ueirjl.jpg"
+      alt="Capa oficial do álbum Blonde, de Frank Ocean, fotografada por Wolfgang Tillmans"
+    />
+    <div class="hero__scrim" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="eyebrow">a visual album, 2016</p>
+      <h1 class="hero__title">blonde</h1>
+      <p class="hero__subtitle">frank ocean</p>
+    </div>
+    <div class="hero__scroll" aria-hidden="true">
+      <span>role</span>
+      <span class="hero__scroll-line"></span>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="bio" id="sobre">
+      <p class="eyebrow">sobre</p>
+      <p class="bio__text">
+        Frank Ocean, nascido Christopher Edwin Breaux em 1987, é um cantor, compositor
+        e produtor americano que redesenhou os limites do R&amp;B contemporâneo.
+        Depois de se juntar ao coletivo Odd Future e estourar com
+        <em>channel ORANGE</em> em 2012, ele desapareceu do radar por quatro anos.
+      </p>
+      <p class="bio__text">
+        Quando voltou, em agosto de 2016, foi com dois projetos quase simultâneos:
+        o filme <em>Endless</em> e o álbum <em>Blonde</em> — lançado de surpresa,
+        fora de qualquer contrato de gravadora, acompanhado da revista
+        <em>Boys Don't Cry</em>. A estética do período é deliberadamente crua:
+        tipografia em caixa baixa, fotografia granulada e queimada de sol, silêncio
+        entre as faixas.
+      </p>
+    </section>
+
+    <section class="gallery" id="galeria">
+      <p class="eyebrow eyebrow--center">imagens</p>
+
+      <figure class="gallery__item gallery__item--tall">
+        <img
+          src="https://res.cloudinary.com/l240ocdn/image/upload/w_900,h_1100,c_fill,g_auto,e_sepia:80/v1785268842/frankocean_o0qnm1.webp"
+          alt="Capa alternativa do álbum Blonde"
+          loading="lazy"
+        />
+        <figcaption>
+          <span class="gallery__label">capa alternativa</span>
+          <span class="gallery__transform">c_fill · e_sepia:80</span>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery__item gallery__item--wide">
+        <img
+        src="https://res.cloudinary.com/l240ocdn/image/upload/w_1400,h_900,c_fill,g_auto,e_tint:65:c1652f/v1785278113/frank-ocean-banner-v0-yniq8xmxm41d1_xzl32a.webp"
+        alt="Banner com fotografia de Frank Ocean, tingido em laranja-queimado"
+        loading="lazy"
+        />
+        <figcaption>
+          <span class="gallery__label">banner</span>
+          <span class="gallery__transform">c_fill · e_tint:65:c1652f</span>
+        </figcaption>
+      </figure>
+      
+      <figure class="gallery__item default">
+        <img
+        src="https://res.cloudinary.com/l240ocdn/image/upload/w_900,h_1200,c_fill,g_auto,e_grayscale/v1785268842/blonde_alt_cover_waoopd.jpg"
+        alt="Retrato de Frank Ocean em tom sépia"
+        loading="lazy"
+        />
+        <figcaption>
+          <span class="gallery__label">retrato</span>
+          <span class="gallery__transform">c_fill · e_grayscale</span>
+        </figcaption>
+      </figure>
+
+    </section>
+
+    <section class="video-section" id="video">
+      <p class="eyebrow eyebrow--center">em movimento</p>
+      <div class="video-frame">
+        <video
+          class="video-frame__el"
+          controls
+          preload="metadata"
+          poster="https://res.cloudinary.com/l240ocdn/image/upload/w_1600,h_900,c_fill,g_auto,e_grayscale/v1785268842/blonde_cover_ueirjl.jpg"
+        >
+          <source
+            src="https://res.cloudinary.com/l240ocdn/video/upload/w_1280,c_scale,q_auto/v1785428091/Frank_Ocean_-_Novacane_Official_Music_Video_HIGHEST_QUALITY_oput6s.mp4"
+            type="video/mp4"
+          />
+          Seu navegador não suporta vídeo em HTML5.
+        </video>
+      </div>
+      <p class="video-caption">Novacane — vídeo oficial, 2011</p>
+    </section>
+
+    <section class="tracklist" id="faixas">
+      <p class="eyebrow eyebrow--center">faixas em destaque</p>
+      <ul class="tracklist__list">
+        <li><span>Nikes</span><span>4:08</span></li>
+        <li><span>Ivy</span><span>4:09</span></li>
+        <li><span>Pink + White</span><span>3:04</span></li>
+        <li><span>Self Control</span><span>4:29</span></li>
+        <li><span>Nights</span><span>5:07</span></li>
+        <li><span>Godspeed</span><span>3:24</span></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__wordmark">blonde</p>
+  </footer>
+
+</body>
+</html>
